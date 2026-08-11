@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Raj's Music</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>🎧 Raj's Music</h1>
+            <p>My Personal Playlist</p>
+        </header>
+
+
+        <!-- PLAYER -->
+
+        <div class="player">
+
+            <div class="cover">
+                🎵
+            </div>
+
+            <h2 class="song-title">Song 1</h2>
+
+            <p class="artist">Raj's Playlist</p>
+
+
+            <!-- PROGRESS BAR -->
+
+            <div class="progress-area">
+
+                <span id="current-time">0:00</span>
+
+                <input
+                    type="range"
+                    id="progress"
+                    value="0"
+                    min="0"
+                    max="100"
+                >
+
+                <span id="duration">0:00</span>
+
+            </div>
+
+
+            <!-- CONTROLS -->
+
+            <div class="controls">
+
+                <button class="prev">⏮</button>
+
+                <button class="play">▶</button>
+
+                <button class="next">⏭</button>
+
+            </div>
+
+
+            <!-- VOLUME -->
+
+            <div class="volume">
+
+                🔊
+
+                <input
+                    type="range"
+                    id="volume"
+                    min="0"
+                    max="1"
+                    step="0.01"
+                    value="1"
+                >
+
+            </div>
+
+        </div>
+
+
+        <!-- PLAYLIST -->
+
+        <div class="playlist">
+
+            <h2>My Playlist</h2>
+
+            <div id="playlist-container"></div>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
